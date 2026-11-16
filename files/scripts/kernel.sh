@@ -18,7 +18,7 @@ dnf -y copr enable bieszczaders/kernel-cachyos-addons
 
 # Install CachyOS LTO kernel & akmods
 dnf -y --setopt=tsflags=noscripts install kernel-cachyos kernel-cachyos-devel-matched
-dnf -y swap systemd-oomd-defaults cachyos-settings
+dnf -y swap --allowerasing systemd-oomd-defaults cachyos-settings
 
 # Manually build modules, run depmod
 VER=$(ls /lib/modules) && \
