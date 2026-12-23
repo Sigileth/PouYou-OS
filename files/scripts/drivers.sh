@@ -13,7 +13,7 @@ echo 'install terra repo'
 dnf5 -y install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release{,-extras,-mesa}
 echo 'install from terra repo'
 dnf5 -y install dkms
-dnf5 -y --setopt=tsflags=noscripts --from-repo=terra install dkms-zenergy dkms-xone dkms-xpadneo dkms-xpad-noone xone-firmware dkms-new-lg4ff
+dnf5 -y --setopt=tsflags=noscripts install --from-repo=terra dkms-zenergy dkms-xone dkms-xpadneo dkms-xpad-noone xone-firmware dkms-new-lg4ff
 
 # Build akmods modules
 #mkdir -p /var/log/akmods
